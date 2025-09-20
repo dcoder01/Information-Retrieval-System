@@ -1,0 +1,28 @@
+Original Query: trump
+Processed Terms: ['trump']
+'trump' is present in docs: [1, 2, 3, 5, 6, 7, 9, 13, 17, 18, 19, 20, 22, 23, 25, 28, 29, 30, 33, 35, 36, 38, 39, 41, 45, 48, 51, 52, 53, 55, 60, 64, 65, 66, 67, 70, 72, 74, 75, 81, 82, 84, 90, 92]
+Matching Docs: [1, 2, 3, 5, 6, 7, 9, 13, 17, 18, 19, 20, 22, 23, 25, 28, 29, 30, 33, 35, 36, 38, 39, 41, 45, 48, 51, 52, 53, 55, 60, 64, 65, 66, 67, 70, 72, 74, 75, 81, 82, 84, 90, 92]
+
+Original Query: Republicans
+Processed Terms: ['republican']
+'republican' is present in docs: [11, 56, 90]
+Matching Docs: [11, 56, 90]
+
+Original Query: Democrats Oppose
+Processed Terms: ['democrat', 'oppos']
+'democrat' is present in docs: [21, 25, 31, 41, 47, 50, 71, 77, 87, 96]
+'oppos' is present in docs: [87, 96]
+Matching Docs: [87, 96]
+
+Original Query: Director Describes
+Processed Terms: ['director', 'describ']
+'director' is present in docs: [59, 69, 77, 94]
+'describ' is present in docs: [61, 69]
+Matching Docs: [69]
+
+Original Query: Labor Official
+Processed Terms: ['labor', 'offici']
+'labor' is present in docs: [75]
+'offici' is present in docs: [19, 31, 36, 75]
+Matching Docs: [75]
+
